@@ -1,0 +1,20 @@
+[
+  {
+    "system": "CRM",
+    "email": "jane@example.com",
+    "name": "Jane Roe",
+    "account_id": "A-102",
+    "region": "US"
+  },
+  {
+    "system": "Support",
+    "email": "jane@example.com",
+    "ticket_count": 4,
+    "latest_case": "Password reset"
+  },
+  {
+    "system": "Marketing",
+    "email": "alex@example.com",
+    "segment": "Enterprise"
+  }
+]
